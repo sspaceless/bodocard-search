@@ -14,7 +14,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=39",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "1d0a44b533ad9d64"
+    ],
     "active": true
   },
   {
@@ -44,7 +46,10 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c",
+      "266037bb7a268941"
+    ],
     "active": true
   },
   {
@@ -73,7 +78,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -107,20 +114,26 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0",
+      "6cee32c0a8d5edf3"
+    ],
     "active": true
   },
   {
     "value": "1107",
     "label": "AINSAINS",
     "website": "https://ainsains.com.ua",
+    "displayLabel": "ainsains",
     "sources": [
       "https://bodocard.ua/activate/ainsains/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -136,7 +149,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=34"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -148,7 +163,10 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=27"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "dd87ce61f39a9941",
+      "46ecfc643e1289a6"
+    ],
     "active": true
   },
   {
@@ -176,7 +194,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -190,13 +210,16 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=34"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
     "value": "1274",
     "label": "AS Laboratory",
     "website": "https://aslaboratory.com.ua/ua/",
+    "displayLabel": "A's Laboratory",
     "sources": [
       "https://bodocard.ua/activate/aslaboratory/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=11",
@@ -204,7 +227,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -217,7 +242,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=20",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "4a9130cafe6aac31"
+    ],
     "active": true
   },
   {
@@ -231,7 +258,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=9"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -244,7 +273,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "7e7ed8565953b850"
+    ],
     "active": true
   },
   {
@@ -270,13 +301,16 @@
     "value": "998",
     "label": "All Right",
     "website": "https://allright.com/uk",
+    "displayLabel": "AllRight",
     "sources": [
       "https://bodocard.ua/activate/allright/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=9",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=27"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "dd87ce61f39a9941"
+    ],
     "active": true
   },
   {
@@ -289,20 +323,25 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
     "value": "1019",
     "label": "AntiSchool",
     "website": "https://antischool.online/",
+    "displayLabel": "АнтиШкола",
     "sources": [
       "https://bodocard.ua/activate/antischool/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=27"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "dd87ce61f39a9941"
+    ],
     "active": true
   },
   {
@@ -331,7 +370,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=22"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "6065fa95d1235097"
+    ],
     "active": true
   },
   {
@@ -360,7 +401,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -402,6 +445,7 @@
     "value": "1138",
     "label": "Arti",
     "website": "https://artilikeart.com",
+    "displayLabel": "ARTI",
     "sources": [
       "https://bodocard.ua/activate/arti/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
@@ -409,7 +453,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -421,7 +467,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=2",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "8e4ed3c29bca6d56"
+    ],
     "active": true
   },
   {
@@ -436,7 +484,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=9",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -449,7 +499,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "0cb7a840c68c3ad6"
+    ],
     "active": true
   },
   {
@@ -462,7 +514,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "22b9322da35edf8d"
+    ],
     "active": true
   },
   {
@@ -475,7 +529,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "0cb7a840c68c3ad6"
+    ],
     "active": true
   },
   {
@@ -490,7 +546,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -505,7 +563,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -539,7 +599,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=32"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "8e4ed3c29bca6d56"
+    ],
     "active": true
   },
   {
@@ -552,7 +614,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=16",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "9d9dae3a22f38589"
+    ],
     "active": true
   },
   {
@@ -566,7 +630,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=9",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=34"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "7e7ed8565953b850"
+    ],
     "active": true
   },
   {
@@ -581,13 +647,16 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=34"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "7e7ed8565953b850"
+    ],
     "active": true
   },
   {
     "value": "985",
     "label": "Bagtone",
     "website": "https://bagtone.ua/uk/",
+    "displayLabel": "BagTone",
     "sources": [
       "https://bodocard.ua/activate/bagtone/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
@@ -595,7 +664,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=34"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "7e7ed8565953b850"
+    ],
     "active": true
   },
   {
@@ -660,7 +731,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -673,7 +746,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=22"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "6065fa95d1235097"
+    ],
     "active": true
   },
   {
@@ -733,13 +808,16 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=20",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "4a9130cafe6aac31"
+    ],
     "active": true
   },
   {
     "value": "823",
     "label": "BlackWood",
     "website": "https://blackwood.ua/",
+    "displayLabel": "BLACKWOOD Atelier",
     "sources": [
       "https://bodocard.ua/activate/blackwood/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
@@ -747,13 +825,16 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=34"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "7e7ed8565953b850"
+    ],
     "active": true
   },
   {
     "value": "824",
     "label": "Blanknote",
     "website": "https://blanknote.ua/ua/",
+    "displayLabel": "BlankNote",
     "sources": [
       "https://bodocard.ua/activate/blanknote/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
@@ -762,7 +843,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=34"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "7e7ed8565953b850"
+    ],
     "active": true
   },
   {
@@ -775,7 +858,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -830,26 +915,32 @@
     "value": "1292",
     "label": "Brands.ua",
     "website": "https://brands.com.ua/",
+    "displayLabel": "BRANDS.UA",
     "sources": [
       "https://bodocard.ua/activate/brandsua/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=28"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
     "value": "1092",
     "label": "Briar",
     "website": "https://briar.in.ua",
+    "displayLabel": "BRIAR",
     "sources": [
       "https://bodocard.ua/activate/briar/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=34"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "7e7ed8565953b850"
+    ],
     "active": true
   },
   {
@@ -957,7 +1048,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=34"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "965d4a798b6fbd33"
+    ],
     "active": true
   },
   {
@@ -1036,6 +1129,7 @@
     "value": "782",
     "label": "Cote & Jeunot",
     "website": "https://cote-jeunot.com/en/",
+    "displayLabel": "Côte & Jeunot",
     "sources": [
       "https://bodocard.ua/activate/cote-jeunot/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
@@ -1044,7 +1138,10 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "4a9130cafe6aac31",
+      "0242f568c8f769d5"
+    ],
     "active": true
   },
   {
@@ -1076,13 +1173,16 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
     "value": "981",
     "label": "DD Wonder",
     "website": "https://ddwonder.com.ua/",
+    "displayLabel": "DD WONDER",
     "sources": [
       "https://bodocard.ua/activate/ddwonder/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=12",
@@ -1090,7 +1190,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -1159,7 +1261,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -1191,20 +1295,25 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=22"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "6065fa95d1235097"
+    ],
     "active": true
   },
   {
     "value": "1226",
     "label": "Dogs & Burgers",
     "website": "https://linktr.ee/dogzburgerz",
+    "displayLabel": "Dogs&Burgers",
     "sources": [
       "https://bodocard.ua/activate/dogzburgerz/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=16",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "9d9dae3a22f38589"
+    ],
     "active": true
   },
   {
@@ -1232,7 +1341,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -1259,7 +1370,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=22"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "6065fa95d1235097"
+    ],
     "active": true
   },
   {
@@ -1273,20 +1386,25 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
     "value": "1276",
     "label": "ELLA BACHE",
     "website": "https://ellabache.com.ua/",
+    "displayLabel": "ELLA BACHÉ",
     "sources": [
       "https://bodocard.ua/activate/ellabache/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=11",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -1310,6 +1428,7 @@
     "value": "1250",
     "label": "EROMIN",
     "website": "https://www.eromin-store.com/",
+    "displayLabel": "ERǑMIN HATS",
     "sources": [
       "https://bodocard.ua/activate/eromin/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
@@ -1317,7 +1436,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "7e7ed8565953b850"
+    ],
     "active": true
   },
   {
@@ -1354,7 +1475,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=34"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "7e7ed8565953b850"
+    ],
     "active": true
   },
   {
@@ -1368,7 +1491,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=9",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=27"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "dd87ce61f39a9941"
+    ],
     "active": true
   },
   {
@@ -1381,7 +1506,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "4a9130cafe6aac31"
+    ],
     "active": true
   },
   {
@@ -1394,7 +1521,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "8e4ed3c29bca6d56"
+    ],
     "active": true
   },
   {
@@ -1409,7 +1538,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "4a9130cafe6aac31"
+    ],
     "active": true
   },
   {
@@ -1422,7 +1553,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=34"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "7e7ed8565953b850"
+    ],
     "active": true
   },
   {
@@ -1489,7 +1622,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=1",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "29b692e417a12ac2"
+    ],
     "active": true
   },
   {
@@ -1502,7 +1637,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -1569,7 +1706,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=34"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -1584,7 +1723,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=37"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "4a9130cafe6aac31"
+    ],
     "active": true
   },
   {
@@ -1633,7 +1774,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=16",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "9d9dae3a22f38589"
+    ],
     "active": true
   },
   {
@@ -1665,7 +1808,10 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=39",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "ec19acc846fd9c25",
+      "1d0a44b533ad9d64"
+    ],
     "active": true
   },
   {
@@ -1678,13 +1824,16 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
     "value": "1233",
     "label": "Giulia",
     "website": "https://giulia.com.ua/",
+    "displayLabel": "GIULIA",
     "sources": [
       "https://bodocard.ua/activate/giulia/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=11",
@@ -1693,7 +1842,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=28",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "965d4a798b6fbd33"
+    ],
     "active": true
   },
   {
@@ -1723,7 +1874,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=16",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "9d9dae3a22f38589"
+    ],
     "active": true
   },
   {
@@ -1751,13 +1904,16 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
     "value": "1055",
     "label": "Gudzyk",
     "website": "https://gudzyk.ua",
+    "displayLabel": "GUDZYK",
     "sources": [
       "https://bodocard.ua/activate/gudzyk/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
@@ -1766,7 +1922,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=34"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "7e7ed8565953b850"
+    ],
     "active": true
   },
   {
@@ -1794,7 +1952,9 @@
       "https://bodocard.ua/activate/heybecca/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "b364dab32f130afb"
+    ],
     "active": true
   },
   {
@@ -1810,19 +1970,24 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=34"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "7e7ed8565953b850"
+    ],
     "active": true
   },
   {
     "value": "1013",
     "label": "HIS",
     "website": "https://his.ua/ua",
+    "displayLabel": "HIS.UA",
     "sources": [
       "https://bodocard.ua/activate/his/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=12",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "5935c126807fdce5"
+    ],
     "active": true
   },
   {
@@ -1867,7 +2032,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=22"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "6065fa95d1235097"
+    ],
     "active": true
   },
   {
@@ -1896,7 +2063,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=27"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "dd87ce61f39a9941"
+    ],
     "active": true
   },
   {
@@ -1919,6 +2088,7 @@
     "value": "788",
     "label": "Hollyskin",
     "website": "https://hollyskin.com.ua/",
+    "displayLabel": "HOLLYSKIN",
     "sources": [
       "https://bodocard.ua/activate/hollyskin/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=11",
@@ -1927,7 +2097,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -1941,7 +2113,10 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=40"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "5935c126807fdce5",
+      "9b6dc920a4e08237"
+    ],
     "active": true
   },
   {
@@ -1956,7 +2131,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=34"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "7e7ed8565953b850"
+    ],
     "active": true
   },
   {
@@ -1971,7 +2148,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=17",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=38"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "b364dab32f130afb"
+    ],
     "active": true
   },
   {
@@ -1983,13 +2162,16 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=11",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "ba1c5c0f3285f7a9"
+    ],
     "active": true
   },
   {
     "value": "995",
     "label": "Impero Group",
     "website": "https://impero-uomo.com.ua/ua",
+    "displayLabel": "IMPERO",
     "sources": [
       "https://bodocard.ua/activate/imperogroup/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
@@ -1997,7 +2179,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=34"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -2010,13 +2194,16 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
     "value": "838",
     "label": "Intimo",
     "website": "https://www.intimo.com.ua/ua/",
+    "displayLabel": "INTIMO",
     "sources": [
       "https://bodocard.ua/activate/intimo/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
@@ -2025,7 +2212,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "965d4a798b6fbd33"
+    ],
     "active": true
   },
   {
@@ -2038,7 +2227,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -2052,7 +2243,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -2066,7 +2259,10 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=9",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=40"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "5935c126807fdce5",
+      "9b6dc920a4e08237"
+    ],
     "active": true
   },
   {
@@ -2098,7 +2294,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -2111,7 +2309,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -2160,7 +2360,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "7e7ed8565953b850"
+    ],
     "active": true
   },
   {
@@ -2190,7 +2392,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=28"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "965d4a798b6fbd33"
+    ],
     "active": true
   },
   {
@@ -2204,7 +2408,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=28",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "965d4a798b6fbd33"
+    ],
     "active": true
   },
   {
@@ -2219,7 +2425,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -2284,7 +2492,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -2297,7 +2507,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=20"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "4a9130cafe6aac31"
+    ],
     "active": true
   },
   {
@@ -2310,7 +2522,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=39",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "22b9322da35edf8d"
+    ],
     "active": true
   },
   {
@@ -2323,7 +2537,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -2356,7 +2572,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "d7fea4818a02b963"
+    ],
     "active": true
   },
   {
@@ -2370,7 +2588,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -2384,7 +2604,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=9"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "965d4a798b6fbd33"
+    ],
     "active": true
   },
   {
@@ -2397,7 +2619,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -2411,7 +2635,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "4a9130cafe6aac31"
+    ],
     "active": true
   },
   {
@@ -2427,7 +2653,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -2441,7 +2669,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -2454,7 +2684,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -2482,7 +2714,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=22"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "6065fa95d1235097"
+    ],
     "active": true
   },
   {
@@ -2525,7 +2759,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=9",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=36"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "c1b6eef231ecde8f"
+    ],
     "active": true
   },
   {
@@ -2538,7 +2774,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=34"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -2609,6 +2847,7 @@
     "value": "1162",
     "label": "Levity",
     "website": "https://levity.ua/",
+    "displayLabel": "LEVITY",
     "sources": [
       "https://bodocard.ua/activate/levity/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
@@ -2616,7 +2855,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=28"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "965d4a798b6fbd33"
+    ],
     "active": true
   },
   {
@@ -2651,7 +2892,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=34"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -2681,7 +2924,10 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=40"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "9b6dc920a4e08237",
+      "965d4a798b6fbd33"
+    ],
     "active": true
   },
   {
@@ -2728,7 +2974,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -2742,13 +2990,16 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=34"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
     "value": "843",
     "label": "MARIE FRESH COSMETICS",
     "website": "https://mariefreshcosmetics.com/",
+    "displayLabel": "Marie Fresh Cosmetics",
     "sources": [
       "https://bodocard.ua/activate/mariefreshcosmetics/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=11",
@@ -2757,7 +3008,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -2802,6 +3055,7 @@
     "value": "1062",
     "label": "MELANI",
     "website": "https://melani.shop/",
+    "displayLabel": "МЕЛАНІ",
     "sources": [
       "https://bodocard.ua/activate/melani/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=11",
@@ -2811,7 +3065,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -2847,13 +3103,16 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
     "value": "1365",
     "label": "MOE-MOE",
     "website": "https://moemoe.com.ua/",
+    "displayLabel": "MOE",
     "sources": [
       "https://bodocard.ua/activate/moemoe/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
@@ -2861,7 +3120,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "7e7ed8565953b850"
+    ],
     "active": true
   },
   {
@@ -2919,6 +3180,7 @@
     "value": "931",
     "label": "Manset",
     "website": "https://manset.com.ua/-ua/",
+    "displayLabel": "MAN's SET",
     "sources": [
       "https://bodocard.ua/activate/manset/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
@@ -2926,7 +3188,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=28"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "965d4a798b6fbd33"
+    ],
     "active": true
   },
   {
@@ -2948,13 +3212,16 @@
     "value": "1101",
     "label": "Maroda",
     "website": "https://maroda.com.ua/",
+    "displayLabel": "MARODA jewelry",
     "sources": [
       "https://bodocard.ua/activate/maroda/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=20",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "4a9130cafe6aac31"
+    ],
     "active": true
   },
   {
@@ -2999,7 +3266,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=16",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "9d9dae3a22f38589"
+    ],
     "active": true
   },
   {
@@ -3022,6 +3291,7 @@
     "value": "1150",
     "label": "Minimi",
     "website": "https://minimi.in.ua/",
+    "displayLabel": "MiniMi",
     "sources": [
       "https://bodocard.ua/activate/minimi/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=11",
@@ -3031,13 +3301,17 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0",
+      "c1b6eef231ecde8f"
+    ],
     "active": true
   },
   {
     "value": "1037",
     "label": "Minnim",
     "website": "https://minnim.ua/",
+    "displayLabel": "minnim",
     "sources": [
       "https://bodocard.ua/activate/minnim/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
@@ -3045,7 +3319,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -3059,26 +3335,32 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=20",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "4a9130cafe6aac31"
+    ],
     "active": true
   },
   {
     "value": "1004",
     "label": "Mon Cheri",
     "website": "https://epicentrk.ua/ua/info/shop-in-shop/mon-cheri.html",
+    "displayLabel": "Mon Chéri",
     "sources": [
       "https://bodocard.ua/activate/moncheri/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=11",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
     "value": "846",
     "label": "Monpacie",
     "website": "https://monpacie.com.ua/uk/",
+    "displayLabel": "Монпасьє",
     "sources": [
       "https://bodocard.ua/activate/monpacie/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
@@ -3087,7 +3369,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=39"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "66525cfb8e23f01c"
+    ],
     "active": true
   },
   {
@@ -3115,7 +3399,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=20",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "7e7ed8565953b850"
+    ],
     "active": true
   },
   {
@@ -3128,7 +3414,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "8e4ed3c29bca6d56"
+    ],
     "active": true
   },
   {
@@ -3143,7 +3431,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -3156,13 +3446,16 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=16",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "9d9dae3a22f38589"
+    ],
     "active": true
   },
   {
     "value": "797",
     "label": "Must Have",
     "website": "https://musthave.ua/ua",
+    "displayLabel": "MustHave",
     "sources": [
       "https://bodocard.ua/activate/musthave/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
@@ -3171,7 +3464,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -3199,19 +3494,25 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=28"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "965d4a798b6fbd33"
+    ],
     "active": true
   },
   {
     "value": "1030",
     "label": "MВM MY HOME",
     "website": "https://mbmmyhome.ua/",
+    "displayLabel": "MBM HOME",
     "sources": [
       "https://bodocard.ua/activate/mbmmyhome/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=12",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "9b6dc920a4e08237",
+      "22b9322da35edf8d"
+    ],
     "active": true
   },
   {
@@ -3244,7 +3545,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -3257,7 +3560,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "57702313caf15afd"
+    ],
     "active": true
   },
   {
@@ -3270,7 +3575,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=9",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=40"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "9b6dc920a4e08237"
+    ],
     "active": true
   },
   {
@@ -3284,7 +3591,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -3298,7 +3607,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "7e7ed8565953b850"
+    ],
     "active": true
   },
   {
@@ -3324,7 +3635,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "0cb7a840c68c3ad6"
+    ],
     "active": true
   },
   {
@@ -3355,7 +3668,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -3368,7 +3683,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=20",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "4a9130cafe6aac31"
+    ],
     "active": true
   },
   {
@@ -3382,7 +3699,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "4a9130cafe6aac31"
+    ],
     "active": true
   },
   {
@@ -3395,7 +3714,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=34"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -3409,7 +3730,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -3443,7 +3766,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -3473,7 +3798,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -3504,7 +3831,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=9",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -3521,7 +3850,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -3549,7 +3880,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=34"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "7e7ed8565953b850"
+    ],
     "active": true
   },
   {
@@ -3611,13 +3944,16 @@
     "value": "1277",
     "label": "Purles",
     "website": "https://purles.com.ua/",
+    "displayLabel": "Purlés",
     "sources": [
       "https://bodocard.ua/activate/purles/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=11",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -3631,7 +3967,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -3644,7 +3982,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -3695,13 +4035,16 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=31",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "56b517b150ea22ea"
+    ],
     "active": true
   },
   {
     "value": "1197",
     "label": "Re.Care",
     "website": "https://fmtarget.com/click?o=9&amp;a=2087",
+    "displayLabel": "RE.CARE",
     "sources": [
       "https://bodocard.ua/activate/recare/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=11",
@@ -3710,7 +4053,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -3723,7 +4068,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -3736,7 +4083,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -3749,20 +4098,25 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "7e7ed8565953b850"
+    ],
     "active": true
   },
   {
     "value": "1025",
     "label": "Runa Bags",
     "website": "https://runabags.com.ua/",
+    "displayLabel": "Runa.Bags",
     "sources": [
       "https://bodocard.ua/activate/runabags/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=34"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "7e7ed8565953b850"
+    ],
     "active": true
   },
   {
@@ -3774,31 +4128,39 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=27"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "dd87ce61f39a9941"
+    ],
     "active": true
   },
   {
     "value": "1119",
     "label": "SIL'",
     "website": "https://sil-wear.com/?srsltid=AfmBOoqd6etWn6tVDo7paMobmCyh_OSE30B8-ZnUWNDrzEd7Kvn1ljG5",
+    "displayLabel": "sil wear",
     "sources": [
       "https://bodocard.ua/activate/sil/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
     "value": "1297",
     "label": "SIX ZEROS",
     "website": "https://six000000.com/",
+    "displayLabel": "SixZeros",
     "sources": [
       "https://bodocard.ua/activate/sixzeros/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -3812,7 +4174,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=34"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -3824,7 +4188,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=20",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "4a9130cafe6aac31"
+    ],
     "active": true
   },
   {
@@ -3855,7 +4221,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=25",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -3869,7 +4237,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=28",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "965d4a798b6fbd33"
+    ],
     "active": true
   },
   {
@@ -3882,7 +4252,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=38",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "7e7ed8565953b850"
+    ],
     "active": true
   },
   {
@@ -3895,7 +4267,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=22"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "6065fa95d1235097"
+    ],
     "active": true
   },
   {
@@ -3908,7 +4282,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=34"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -3940,7 +4316,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -3988,7 +4366,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "8e4ed3c29bca6d56"
+    ],
     "active": true
   },
   {
@@ -4002,7 +4382,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "8e4ed3c29bca6d56"
+    ],
     "active": true
   },
   {
@@ -4014,7 +4396,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=16",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "9d9dae3a22f38589"
+    ],
     "active": true
   },
   {
@@ -4029,7 +4413,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -4042,7 +4428,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -4066,26 +4454,32 @@
     "value": "1063",
     "label": "Styly.sh",
     "website": "https://www.instagram.com/styly.sh/",
+    "displayLabel": "STYLYSH",
     "sources": [
       "https://bodocard.ua/activate/stylysh/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
     "value": "1103",
     "label": "Suavite",
     "website": "https://suavite.ua/",
+    "displayLabel": "SUAVITÉ",
     "sources": [
       "https://bodocard.ua/activate/suavite/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "965d4a798b6fbd33"
+    ],
     "active": true
   },
   {
@@ -4142,7 +4536,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=12",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "df0a37d9ca9849ec"
+    ],
     "active": true
   },
   {
@@ -4187,7 +4583,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=20",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "4a9130cafe6aac31"
+    ],
     "active": true
   },
   {
@@ -4199,7 +4597,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=16",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "9d9dae3a22f38589"
+    ],
     "active": true
   },
   {
@@ -4211,7 +4611,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=9",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=27"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "dd87ce61f39a9941"
+    ],
     "active": true
   },
   {
@@ -4238,7 +4640,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=16",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "9d9dae3a22f38589"
+    ],
     "active": true
   },
   {
@@ -4262,6 +4666,7 @@
     "value": "1084",
     "label": "The Base",
     "website": "https://thebase.in.ua/",
+    "displayLabel": "BASE",
     "sources": [
       "https://bodocard.ua/activate/thebase/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
@@ -4269,7 +4674,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=17"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -4283,7 +4690,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=34"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "7e7ed8565953b850"
+    ],
     "active": true
   },
   {
@@ -4298,13 +4707,16 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "040cad390bb65062"
+    ],
     "active": true
   },
   {
     "value": "1160",
     "label": "The Homest",
     "website": "https://thehomest.com.ua/",
+    "displayLabel": "THE HOMEST",
     "sources": [
       "https://bodocard.ua/activate/thehomest/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=12",
@@ -4312,7 +4724,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "a27f1b62dc42d6a2"
+    ],
     "active": true
   },
   {
@@ -4327,7 +4741,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=34"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "7e7ed8565953b850"
+    ],
     "active": true
   },
   {
@@ -4358,7 +4774,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -4373,7 +4791,10 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=9",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=36"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0",
+      "c1b6eef231ecde8f"
+    ],
     "active": true
   },
   {
@@ -4406,7 +4827,10 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=9",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=36"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0",
+      "c1b6eef231ecde8f"
+    ],
     "active": true
   },
   {
@@ -4434,7 +4858,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=28"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "965d4a798b6fbd33"
+    ],
     "active": true
   },
   {
@@ -4484,7 +4910,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=34"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -4510,6 +4938,7 @@
     "value": "1173",
     "label": "VERBENA",
     "website": "https://verbena.com.ua",
+    "displayLabel": "Verbena",
     "sources": [
       "https://bodocard.ua/activate/verbena/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
@@ -4517,7 +4946,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=34"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "7e7ed8565953b850"
+    ],
     "active": true
   },
   {
@@ -4532,7 +4963,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=34"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -4545,7 +4978,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=16",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "9d9dae3a22f38589"
+    ],
     "active": true
   },
   {
@@ -4559,13 +4994,16 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
     "value": "1179",
     "label": "Vintage beauty",
     "website": "https://vbeauty.com.ua/",
+    "displayLabel": "VBeauty",
     "sources": [
       "https://bodocard.ua/activate/vbeauty/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=11",
@@ -4574,7 +5012,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -4605,7 +5045,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -4618,7 +5060,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=28"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "965d4a798b6fbd33"
+    ],
     "active": true
   },
   {
@@ -4633,7 +5077,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -4647,7 +5093,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -4690,7 +5138,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "a27f1b62dc42d6a2"
+    ],
     "active": true
   },
   {
@@ -4738,12 +5188,15 @@
     "value": "1109",
     "label": "Wear Me",
     "website": "https://wearme.ua/",
+    "displayLabel": "WearMe",
     "sources": [
       "https://bodocard.ua/activate/wearme/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -4757,7 +5210,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -4771,13 +5226,16 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
     "value": "1128",
     "label": "Woaw.ua",
     "website": "https://woaw.com.ua/",
+    "displayLabel": "WOAW",
     "sources": [
       "https://bodocard.ua/activate/woawua/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
@@ -4785,7 +5243,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=34"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -4799,7 +5259,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "965d4a798b6fbd33"
+    ],
     "active": true
   },
   {
@@ -4822,6 +5284,7 @@
     "value": "1143",
     "label": "YaKUSH",
     "website": "https://yakush.shop/",
+    "displayLabel": "YAKUSH Living",
     "sources": [
       "https://bodocard.ua/activate/yakush/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=12",
@@ -4829,7 +5292,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=40"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "22b9322da35edf8d"
+    ],
     "active": true
   },
   {
@@ -4844,7 +5309,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "4a9130cafe6aac31"
+    ],
     "active": true
   },
   {
@@ -4872,7 +5339,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=20",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "4a9130cafe6aac31"
+    ],
     "active": true
   },
   {
@@ -4886,7 +5355,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=20",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "4a9130cafe6aac31"
+    ],
     "active": true
   },
   {
@@ -4900,7 +5371,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "4a9130cafe6aac31"
+    ],
     "active": true
   },
   {
@@ -4916,7 +5389,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -4929,7 +5404,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=34"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "7e7ed8565953b850"
+    ],
     "active": true
   },
   {
@@ -4942,13 +5419,16 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=20",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "4a9130cafe6aac31"
+    ],
     "active": true
   },
   {
     "value": "1205",
     "label": "Zhilyova",
     "website": "https://www.zhilyova.ua/",
+    "displayLabel": "ZHILYOVA",
     "sources": [
       "https://bodocard.ua/activate/zhilyova/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
@@ -4956,7 +5436,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=28"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "965d4a798b6fbd33"
+    ],
     "active": true
   },
   {
@@ -4972,7 +5454,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -4987,26 +5471,32 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "040cad390bb65062"
+    ],
     "active": true
   },
   {
     "value": "1135",
     "label": "beze",
     "website": "https://beze.com.ua/",
+    "displayLabel": "BEZE",
     "sources": [
       "https://bodocard.ua/activate/beze/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=2",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "22b9322da35edf8d"
+    ],
     "active": true
   },
   {
     "value": "1252",
     "label": "bisu",
     "website": "https://bisu.com.ua/",
+    "displayLabel": "BISU",
     "sources": [
       "https://bodocard.ua/activate/bisu/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
@@ -5014,7 +5504,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=34"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "7e7ed8565953b850"
+    ],
     "active": true
   },
   {
@@ -5040,6 +5532,7 @@
     "value": "612",
     "label": "bomond",
     "website": "https://bomond.ua/",
+    "displayLabel": "БОМОНД",
     "sources": [
       "https://bodocard.ua/activate/bomond/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=11",
@@ -5049,7 +5542,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -5064,7 +5559,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "965d4a798b6fbd33"
+    ],
     "active": true
   },
   {
@@ -5076,7 +5573,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -5089,7 +5588,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -5103,20 +5604,25 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=9"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
     "value": "1059",
     "label": "enjoy",
     "website": "https://enjoy.ua",
+    "displayLabel": "ENJOY",
     "sources": [
       "https://bodocard.ua/activate/enjoy/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=12",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "5935c126807fdce5"
+    ],
     "active": true
   },
   {
@@ -5131,7 +5637,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=34"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -5147,25 +5655,31 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "7a6558a8c751a8be"
+    ],
     "active": true
   },
   {
     "value": "752",
     "label": "il Molino",
     "website": "https://ilmolino.ua/",
+    "displayLabel": "ilMolino",
     "sources": [
       "https://bodocard.ua/activate/ilmolino/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=16",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "9d9dae3a22f38589"
+    ],
     "active": true
   },
   {
     "value": "991",
     "label": "kiki",
     "website": "https://kiki.in.ua/",
+    "displayLabel": "KIKI",
     "sources": [
       "https://bodocard.ua/activate/kiki/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
@@ -5174,7 +5688,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=34"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -5197,6 +5713,7 @@
     "value": "997",
     "label": "mamash",
     "website": "https://mamash.ua/",
+    "displayLabel": "MAMASH",
     "sources": [
       "https://bodocard.ua/activate/mamash/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=12",
@@ -5206,7 +5723,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=29"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -5229,13 +5748,16 @@
     "value": "1350",
     "label": "nowateen",
     "website": "https://nowateen.com.ua/",
+    "displayLabel": "Nowateen",
     "sources": [
       "https://bodocard.ua/activate/nowateen/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=11",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=9"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "65b7d8c0f3dcb2a0"
+    ],
     "active": true
   },
   {
@@ -5249,7 +5771,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "8e4ed3c29bca6d56"
+    ],
     "active": true
   },
   {
@@ -5314,7 +5838,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=20",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "4a9130cafe6aac31"
+    ],
     "active": true
   },
   {
@@ -5327,13 +5853,16 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=28"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "965d4a798b6fbd33"
+    ],
     "active": true
   },
   {
     "value": "1315",
     "label": "scowth",
     "website": "https://scowth.com",
+    "displayLabel": "SCOWTH",
     "sources": [
       "https://bodocard.ua/activate/scowth/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
@@ -5341,7 +5870,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=28"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "965d4a798b6fbd33"
+    ],
     "active": true
   },
   {
@@ -5364,6 +5895,7 @@
     "value": "973",
     "label": "smth-underwear",
     "website": "https://smth-underwear.com/",
+    "displayLabel": "SMTH.",
     "sources": [
       "https://bodocard.ua/activate/smthunderwear/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
@@ -5371,7 +5903,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=28",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "965d4a798b6fbd33"
+    ],
     "active": true
   },
   {
@@ -5384,7 +5918,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=15",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=38"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f68096ab39be25d7"
+    ],
     "active": true
   },
   {
@@ -5505,7 +6041,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=16",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "9d9dae3a22f38589"
+    ],
     "active": true
   },
   {
@@ -5518,7 +6056,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=16",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "9d9dae3a22f38589"
+    ],
     "active": true
   },
   {
@@ -5562,7 +6102,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=16",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "9d9dae3a22f38589"
+    ],
     "active": true
   },
   {
@@ -5575,7 +6117,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=16",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "9d9dae3a22f38589"
+    ],
     "active": true
   },
   {
@@ -5588,7 +6132,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=16",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "9d9dae3a22f38589"
+    ],
     "active": true
   },
   {
@@ -5620,7 +6166,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=25",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "846a82a63860a977"
+    ],
     "active": true
   },
   {
@@ -5636,7 +6184,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -5649,7 +6199,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "8e4ed3c29bca6d56"
+    ],
     "active": true
   },
   {
@@ -5699,7 +6251,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=25"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "846a82a63860a977"
+    ],
     "active": true
   },
   {
@@ -5712,7 +6266,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=16",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "9d9dae3a22f38589"
+    ],
     "active": true
   },
   {
@@ -5740,7 +6296,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=16",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "9d9dae3a22f38589"
+    ],
     "active": true
   },
   {
@@ -5754,7 +6312,10 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=40"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "22b9322da35edf8d",
+      "9b6dc920a4e08237"
+    ],
     "active": true
   },
   {
@@ -5767,20 +6328,25 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=16",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "7b2ef95269401784"
+    ],
     "active": true
   },
   {
     "value": "1335",
     "label": "Діана. Кав’ярня просто неба",
     "website": "https://www.fest.lviv.ua/uk/restaurants/diananarynku/",
+    "displayLabel": "Діана. Кавʼярня просто неба",
     "sources": [
       "https://bodocard.ua/activate/diana/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=16",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "9d9dae3a22f38589"
+    ],
     "active": true
   },
   {
@@ -5832,6 +6398,7 @@
     "value": "1210",
     "label": "КОRА",
     "website": "https://kora.ua",
+    "displayLabel": "KORA",
     "sources": [
       "https://bodocard.ua/activate/kora/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
@@ -5840,20 +6407,25 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=40"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
     "value": "1248",
     "label": "КЮЗ",
     "website": "https://kuz.ua/",
+    "displayLabel": "Київський ювелірний завод",
     "sources": [
       "https://bodocard.ua/activate/kiuz/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=20",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "4a9130cafe6aac31"
+    ],
     "active": true
   },
   {
@@ -5866,7 +6438,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=16",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "9d9dae3a22f38589"
+    ],
     "active": true
   },
   {
@@ -5881,7 +6455,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=9",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -5894,7 +6470,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=16",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "9d9dae3a22f38589"
+    ],
     "active": true
   },
   {
@@ -5907,7 +6485,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=16",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "9d9dae3a22f38589"
+    ],
     "active": true
   },
   {
@@ -5934,20 +6514,25 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "7e7ed8565953b850"
+    ],
     "active": true
   },
   {
     "value": "1121",
     "label": "Книголав",
     "website": "https://knigolove.ua/",
+    "displayLabel": "#книголав",
     "sources": [
       "https://bodocard.ua/activate/knigolove/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=9",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=25"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "846a82a63860a977"
+    ],
     "active": true
   },
   {
@@ -5960,7 +6545,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=25"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "846a82a63860a977"
+    ],
     "active": true
   },
   {
@@ -5973,7 +6560,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=16",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "9d9dae3a22f38589"
+    ],
     "active": true
   },
   {
@@ -5986,13 +6575,16 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=27"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "dd87ce61f39a9941"
+    ],
     "active": true
   },
   {
     "value": "1212",
     "label": "ЛУГ",
     "website": "https://luh.com.ua/",
+    "displayLabel": "Луг",
     "sources": [
       "https://bodocard.ua/activate/lug/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
@@ -6000,7 +6592,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -6045,7 +6639,10 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=16",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "9d9dae3a22f38589",
+      "cfa6b433445e2abd"
+    ],
     "active": true
   },
   {
@@ -6058,7 +6655,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=16",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "9d9dae3a22f38589"
+    ],
     "active": true
   },
   {
@@ -6071,7 +6670,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=16",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "9d9dae3a22f38589"
+    ],
     "active": true
   },
   {
@@ -6085,20 +6686,26 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=16"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "9d9dae3a22f38589",
+      "8e4ed3c29bca6d56"
+    ],
     "active": true
   },
   {
     "value": "876",
     "label": "Мазох-cafe",
     "website": "https://www.fest.lviv.ua/uk/restaurants/masochcafe/",
+    "displayLabel": "Мазох. Готель та кафе",
     "sources": [
       "https://bodocard.ua/activate/mazokhcafe/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=16",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "9d9dae3a22f38589"
+    ],
     "active": true
   },
   {
@@ -6110,7 +6717,10 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=17"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "ebaea793a6239ce3",
+      "f68096ab39be25d7"
+    ],
     "active": true
   },
   {
@@ -6123,7 +6733,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=8",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c"
+    ],
     "active": true
   },
   {
@@ -6168,7 +6780,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=16",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "9d9dae3a22f38589"
+    ],
     "active": true
   },
   {
@@ -6225,7 +6839,10 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=13",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "f9e121938e66fb7c",
+      "7e7ed8565953b850"
+    ],
     "active": true
   },
   {
@@ -6253,7 +6870,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=16",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "9d9dae3a22f38589"
+    ],
     "active": true
   },
   {
@@ -6266,7 +6885,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=16",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "9d9dae3a22f38589"
+    ],
     "active": true
   },
   {
@@ -6295,7 +6916,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=16",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "9d9dae3a22f38589"
+    ],
     "active": true
   },
   {
@@ -6359,7 +6982,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=16",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "9d9dae3a22f38589"
+    ],
     "active": true
   },
   {
@@ -6372,7 +6997,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=16",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "9d9dae3a22f38589"
+    ],
     "active": true
   },
   {
@@ -6385,7 +7012,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=16",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "9d9dae3a22f38589"
+    ],
     "active": true
   },
   {
@@ -6429,7 +7058,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "8e4ed3c29bca6d56"
+    ],
     "active": true
   },
   {
@@ -6443,7 +7074,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=24",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "8e4ed3c29bca6d56"
+    ],
     "active": true
   },
   {
@@ -6456,7 +7089,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=20",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "4a9130cafe6aac31"
+    ],
     "active": true
   },
   {
@@ -6484,7 +7119,9 @@
       "https://bodocard.ua/provider-catalog-filter/?categoryId=16",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=4"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "9d9dae3a22f38589"
+    ],
     "active": true
   },
   {
@@ -6584,13 +7221,16 @@
     "value": "1003",
     "label": "Чистий смак",
     "website": "https://pure-taste.com.ua/ua",
+    "displayLabel": "Чистий Смак",
     "sources": [
       "https://bodocard.ua/activate/chystyysmak/",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=2",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=19",
       "https://bodocard.ua/provider-catalog-filter/?categoryId=30"
     ],
-    "tagIds": [],
+    "tagIds": [
+      "8e4ed3c29bca6d56"
+    ],
     "active": true
   },
   {
