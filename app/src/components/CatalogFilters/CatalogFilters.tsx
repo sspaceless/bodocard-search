@@ -36,7 +36,7 @@ export function CatalogFilters() {
           Назва або тег
           <input
             type="search"
-            placeholder="Наприклад, ROZETKA або кавове обладнання"
+            placeholder="Наприклад, ROZETKA або кава"
             value={query}
             onChange={(event) => { setQuery(event.currentTarget.value); }}
           />
