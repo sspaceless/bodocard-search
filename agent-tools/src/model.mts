@@ -12,11 +12,3 @@ export interface TaggedPartner extends EditorialPartner {
 export interface PartnerRecord extends EditorialPartner {
   tagIds: string[]
 }
-
-export interface CatalogEntry {
-  label: string
-  displayLabel?: string
-  tags: string[]
-  url: string
-  website: string | null
-}

@@ -1,6 +1,6 @@
 # BODOCARD Agent Tools
 
-This package applies editorial tags and verified display names to the BODOCARD provider snapshot. It writes the enriched partner data and tag registry, and can build the HTML catalog.
+This package applies editorial tags and verified display names to the BODOCARD provider snapshot. It writes the enriched partner data and tag registry used by the React catalog.
 
 ## Enrich partner data
 
@@ -27,17 +27,17 @@ npm run test:data
 
 | Command | Purpose |
 | --- | --- |
-| `npm run build` | Rebuild [`bodocard-catalog.html`](../bodocard-catalog.html) from the active partners and tag registry. The cached provider snapshot is optional for this build. |
-| `npm run agent -- build` | Report how many partners have website URLs. |
+| `npm run build` | Run the React build from `app/`. Requires Node.js 26 and dependencies installed in `app/`. |
+| `npm run agent -- coverage` | Report how many partners have website URLs. |
 | `npm run check:types` | Check the TypeScript code with `tsgo`. |
 
 ## Files
 
 | Path | Purpose |
 | --- | --- |
-| [`src/cli.mts`](src/cli.mts) | Commands for research, enrichment, and catalog generation |
+| [`src/cli.mts`](src/cli.mts) | Commands for research, enrichment, and website coverage |
 | [`src/classification-rules.mts`](src/classification-rules.mts) | Editable tags, display names, and extra sources |
 | [`src/editorial.mts`](src/editorial.mts) and [`src/tag-registry.mts`](src/tag-registry.mts) | Apply the rules and maintain stable tag IDs and colors |
 | [`src/classification-audit.mts`](src/classification-audit.mts) | Format the local enrichment report |
-| [`src/catalog.mts`](src/catalog.mts) and [`src/model.mts`](src/model.mts) | Assemble catalog records and define the data types |
+| [`src/model.mts`](src/model.mts) | Editorial data types |
 | [`test/data.test.cjs`](test/data.test.cjs) | Verify data integrity |

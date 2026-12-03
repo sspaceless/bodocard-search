@@ -14,7 +14,7 @@ function tagHash(label: string): string {
 
 function defaultColor(hash: string): string {
   const hue = Number.parseInt(hash.slice(0, 4), 16) % 360
-  return `hsl(${hue} 65% 86%)`
+  return `hsl(${String(hue)} 65% 86%)`
 }
 
 export function normalizeTagRegistry(
@@ -48,7 +48,8 @@ export function encodePartnerTags(
       if (existingId !== undefined) return existingId
       const hash = tagHash(label)
       const id = hash.slice(0, 16)
-      if (tagsById.has(id)) throw new Error(`Duplicate tag ID ${id} for ${label} and ${tagsById.get(id)?.label}`)
+      const duplicate = tagsById.get(id)
+      if (duplicate) throw new Error(`Duplicate tag ID ${id} for ${label} and ${duplicate.label}`)
       tagsById.set(id, { label, color: defaultColor(hash) })
       idsByLabel.set(label, id)
       return id

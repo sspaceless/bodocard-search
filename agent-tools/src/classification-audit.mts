@@ -21,9 +21,9 @@ export function formatClassificationAudit(partners: readonly TaggedPartner[]): s
     || b.names.length - a.names.length
     || (keyA < keyB ? -1 : Number(keyA > keyB)),
   )
-  const lines = ordered.map(([key, { names }]) => `${key || 'NONE'} ${names.length} ${names.join('| ')}`)
+  const lines = ordered.map(([key, { names }]) => `${key || 'NONE'} ${String(names.length)} ${names.join('| ')}`)
   const multicategory = partners.filter(partner => partner.tags.includes(multicategoryTag)).length
   const tagged = partners.filter(partner => partner.tags.length > 0).length
-  lines.push(`${partners.length} partners, ${multicategory} multi-category, ${tagged} with tags`)
+  lines.push(`${String(partners.length)} partners, ${String(multicategory)} multi-category, ${String(tagged)} with tags`)
   return lines.join('\n') + '\n'
 }
