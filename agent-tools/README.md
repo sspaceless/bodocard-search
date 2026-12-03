@@ -12,9 +12,9 @@ npm ci
 npm run pending
 ```
 
-`pending` lists providers without editorial tags and includes their website and activation URLs. Both `pending` and `enrich` read the local BODOCARD snapshot without contacting BODOCARD. A separate [parser run](../parser/README.md) creates the snapshot and reconciles activity against the previous data. Editorial research uses official partner websites.
+`pending` lists snapshot providers without a nonempty editorial tag rule and includes their website and activation URLs. Both `pending` and `enrich` read the local BODOCARD snapshot without contacting BODOCARD. A separate [parser run](../parser/README.md) creates the snapshot and reconciles activity against the previous data. Editorial research uses official partner websites.
 
-Follow [AGENTS.md](AGENTS.md) when researching partners. Apply approved changes in [`src/classification-rules.mts`](src/classification-rules.mts), then run:
+Follow [AGENTS.md](AGENTS.md) when researching partners. Apply approved changes using the original BODOCARD name as the rule key in [`src/classification-rules.mts`](src/classification-rules.mts), then run:
 
 ```sh
 npm run enrich
@@ -23,12 +23,15 @@ npm run test:data
 
 `enrich` writes [`data/data.json`](../data/data.json), [`data/tags.json`](../data/tags.json), and the local report `.cache/classification-audit.txt`. The parser sets partner activity during `refresh` or `extract`. Enrichment applies editorial rules to active partners and preserves their status. After a successful run it records `lastClassifiedAt` in [`data/sync.json`](../data/sync.json) as an ISO 8601 UTC timestamp. `test:data` verifies the JSON structure, source URLs, tag references, and classification timestamp.
 
+The optional local `parser/.cache/store-websites.json` maps original BODOCARD names to fallback website URLs. Enrichment uses a fallback when the snapshot has no website for the partner.
+
 ## Build and validate
 
 | Command | Purpose |
 | --- | --- |
 | `npm run build` | Run the React build from `app/`. Requires Node.js 26 and dependencies installed in `app/`. |
-| `npm run agent -- coverage` | Report how many partners have website URLs. |
+| `npm run agent -- coverage` | Report website coverage for active partners and list those with missing URLs. |
+| `npm run lint` | Run ESLint. Warnings fail the check. |
 | `npm run check:types` | Check the TypeScript code with `tsgo`. |
 
 ## Files
