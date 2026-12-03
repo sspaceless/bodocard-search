@@ -1,0 +1,105 @@
+:global(:root) {
+  color-scheme: light dark;
+  --page-background: light-dark(#eef3ef, #111b17);
+  --surface: light-dark(#fff, #1b2822);
+  --text: light-dark(#17241f, #e4eee8);
+  --muted-text: light-dark(#475a50, #afc2b8);
+  --panel-border: light-dark(#d2ded6, #34483e);
+  --control-border: light-dark(#a7b8ad, #617b6e);
+  --button-border: light-dark(#9db9aa, #617b6e);
+  --control-background: light-dark(#f8faf8, #14201b);
+  --icon-background: light-dark(#e6efe8, #2a4034);
+  --favicon-background: #fff;
+  --accent-text: light-dark(#315846, #a5d5bc);
+  --link-text: light-dark(#34614d, #a8d9c0);
+  --button-text: light-dark(#135840, #b2e2c9);
+  --focus: light-dark(#167554, #81d2af);
+  --action-background: light-dark(#1e664b, #9ad9bb);
+  --action-hover: light-dark(#154a36, #b4e6ce);
+  --action-text: light-dark(#fff, #102d21);
+  --tag-text: light-dark(#17241f, #eef6f0);
+  --tag-fallback: #f1f6f2;
+  font-family: system-ui,sans-serif;
+  color: var(--text);
+  background: var(--page-background);
+}
+
+:global(:root[data-theme="light"]) {
+  color-scheme: light;
+}
+
+:global(:root[data-theme="dark"]) {
+  color-scheme: dark;
+}
+
+:global(*) {
+  box-sizing: border-box;
+}
+
+:global(body) {
+  margin: 0;
+}
+
+.page {
+  --section-gap: .75rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--section-gap);
+  max-width: 76rem;
+  margin: auto;
+  padding: 2.5rem clamp(1rem,4vw,3rem);
+}
+
+.header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: .75rem;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: clamp(1.8rem,4vw,3rem);
+  letter-spacing: -.045em;
+  line-height: 1.1;
+  overflow-wrap: anywhere;
+}
+
+.header p {
+  margin: .65rem 0 0;
+  color: var(--muted-text);
+}
+
+:where(.page) button {
+  font: inherit;
+  cursor: pointer;
+}
+
+:where(.page) :focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :where(:global(html), .page, .page *) {
+    transition: background-color 220ms ease, color 220ms ease, border-color 220ms ease,
+      text-decoration-color 220ms ease;
+  }
+
+  :global(:root:active-view-transition),
+  :global(:root:active-view-transition) .page :where(*) {
+    transition-property: none;
+  }
+
+  :global(::view-transition-old(root)),
+  :global(::view-transition-new(root)) {
+    animation-duration: 260ms;
+    animation-timing-function: ease-in-out;
+  }
+}
+
+@media(max-width:44rem) {
+  .page {
+    padding-top: 1.5rem;
+  }
+}

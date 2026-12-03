@@ -1,0 +1,172 @@
+.controls {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  column-gap: 1rem;
+  padding: 1rem;
+  background: var(--surface);
+  border: 1px solid var(--panel-border);
+  border-radius: 1rem;
+}
+
+.controls label {
+  display: grid;
+  gap: .4rem;
+  color: var(--muted-text);
+  font-weight: 650;
+  font-size: .9rem;
+  min-width: 0;
+}
+
+.controls :is(input, select) {
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 400;
+  width: 100%;
+  min-height: 2.75rem;
+  padding: .55rem .75rem;
+  color: var(--text);
+  background: var(--control-background);
+  border: 1px solid var(--control-border);
+  border-radius: .65rem;
+}
+
+.controls input::placeholder {
+  color: var(--muted-text);
+  opacity: 1;
+}
+
+.controls select {
+  cursor: pointer;
+}
+
+@media (forced-colors: none) {
+  .tagField {
+    grid-template-rows: auto 1fr;
+  }
+
+  .tagField select,
+  .tagField::after {
+    grid-area: 2 / 1;
+  }
+
+  .tagField select {
+    appearance: none;
+    padding-inline-end: 2.25rem;
+  }
+
+  .tagField::after {
+    content: "";
+    place-self: center end;
+    margin-inline-end: .9rem;
+    inline-size: .45rem;
+    block-size: .45rem;
+    border-inline-end: 1.5px solid currentColor;
+    border-block-end: 1.5px solid currentColor;
+    transform: translateY(-.1rem) rotate(45deg);
+    pointer-events: none;
+  }
+}
+
+.controls :is(input, select):focus {
+  border-color: var(--focus);
+  outline: none;
+}
+
+.reset:focus-visible {
+  border-color: var(--focus);
+  outline-offset: 2px;
+}
+
+.actionsPanel {
+  grid-column: 1 / -1;
+  overflow: clip;
+  overflow-clip-margin: 5px;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .5rem;
+  padding-top: 1rem;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .4rem;
+  min-width: 0;
+}
+
+.filters button {
+  max-inline-size: 100%;
+  overflow-wrap: anywhere;
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+}
+
+.bar p {
+  margin: 0;
+  color: var(--muted-text);
+  font-size: .9rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.reset {
+  grid-column: 2;
+  justify-self: end;
+  color: var(--button-text);
+  border: 1px solid transparent;
+  background: transparent;
+  border-radius: .65rem;
+  padding: .45rem .7rem;
+}
+
+@media (hover: hover) {
+  .controls :is(input, select):hover:not(:focus) {
+    border-color: var(--accent-text);
+  }
+
+  .reset:hover {
+    background: var(--icon-background);
+  }
+}
+
+@media (forced-colors: active) {
+  .controls :is(input, select):focus {
+    border-color: Highlight;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .actionsPanel {
+    transition: block-size 220ms ease;
+  }
+
+  .controls :is(input, select),
+  .reset {
+    transition: border-color 140ms ease, background-color 140ms ease;
+  }
+}
+
+@media(max-width:44rem) {
+  .controls {
+    grid-template-columns: 1fr;
+  }
+
+  .tagField {
+    margin-block-start: .8rem;
+  }
+
+  .actions {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .reset {
+    grid-column: 1;
+  }
+}

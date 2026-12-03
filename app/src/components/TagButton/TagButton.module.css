@@ -1,0 +1,29 @@
+.tag {
+  --tag-base: var(--tag-color, var(--tag-fallback));
+  --tag-background: light-dark(var(--tag-base), #2a4034);
+  border: 0;
+  background: var(--tag-background);
+  color: var(--tag-text);
+  border-radius: 1rem;
+  padding: .3rem .65rem;
+  text-align: left;
+  font-size: .875rem;
+  font-weight: 400;
+}
+
+@supports (color: oklch(from white 0.49 0.14 h)) {
+  .tag {
+    --tag-background: light-dark(var(--tag-base), oklch(from var(--tag-base) 0.49 0.14 h));
+  }
+}
+
+.tag[aria-disabled=true],
+.tag.remove {
+  font-weight: 500;
+}
+
+@media (hover: hover) {
+  .tag.remove:hover {
+    background-color: color-mix(in oklab, var(--tag-background), #000 12%);
+  }
+}

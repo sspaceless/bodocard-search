@@ -1,0 +1,12 @@
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill,minmax(min(100%,19rem),1fr));
+  gap: var(--section-gap);
+}
+
+.empty {
+  margin: 0;
+  padding: 1rem;
+  background: var(--surface);
+  border-radius: .85rem;
+}

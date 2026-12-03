@@ -1,0 +1,14 @@
+.footer {
+  color: var(--muted-text);
+  font-size: .875rem;
+  text-align: center;
+}
+
+.footer a {
+  color: inherit;
+  text-underline-offset: .2em;
+}
+
+.footer a:hover {
+  color: var(--link-text);
+}

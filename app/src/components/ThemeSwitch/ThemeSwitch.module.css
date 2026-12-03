@@ -1,0 +1,92 @@
+.theme {
+  --segment-width: 2.45rem;
+  --track-padding: .2rem;
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex: none;
+  align-self: flex-start;
+  padding: var(--track-padding);
+  border: 1px solid var(--panel-border);
+  border-radius: 2rem;
+  background: var(--control-background);
+}
+
+.slider {
+  position: absolute;
+  z-index: -1;
+  inset-block: var(--track-padding);
+  inset-inline-start: var(--track-padding);
+  inline-size: var(--segment-width);
+  border: 1px solid var(--panel-border);
+  border-radius: inherit;
+  background: var(--surface);
+  box-shadow: 0 1px 3px #0002;
+}
+
+.theme[data-mode="light"] .slider {
+  transform: translateX(var(--segment-width));
+}
+
+.theme[data-mode="dark"] .slider {
+  transform: translateX(calc(2 * var(--segment-width)));
+}
+
+.option {
+  position: relative;
+  display: grid;
+  place-items: center;
+  inline-size: var(--segment-width);
+  block-size: 2rem;
+  border-radius: inherit;
+  color: var(--muted-text);
+}
+
+.option input {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.option:has(input:focus-visible) {
+  outline: 2px solid var(--focus);
+  outline-offset: -2px;
+}
+
+.icon {
+  inline-size: 1.1rem;
+  block-size: 1.1rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  pointer-events: none;
+}
+
+.option:hover .icon,
+.option input:checked + .icon {
+  color: var(--accent-text);
+}
+
+.option input:checked + .icon {
+  transform: scale(1.1);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .slider {
+    transition: transform .3s cubic-bezier(.2, .75, .25, 1);
+  }
+
+  .icon {
+    transition: color .2s ease, transform .25s ease;
+  }
+
+  :global(:root:active-view-transition) .theme .slider {
+    transition-property: transform;
+  }
+}
