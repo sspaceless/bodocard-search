@@ -8,6 +8,7 @@
     "agent": "node src/cli.mts",
     "pending": "node src/cli.mts pending",
     "enrich": "node src/cli.mts enrich",
+    "sync:favicons": "node src/sync-favicons.mts",
     "build": "npm --prefix ../app run build",
     "check:types": "tsgo --noEmit",
     "test:data": "node --test test/data.test.cjs",

@@ -37,7 +37,7 @@ export function StoreCard({ row, selected, addTag }: StoreCardProps) {
     <article className={styles.card}>
       <div className={styles.heading}>
         <h2 className={styles.title}>
-          <StoreIcon initial={initial} />
+          <StoreIcon initial={initial} hostname={site?.hostname} />
           {site ? (
             <a href={site.href} {...externalLinkProps}>
               {row.displayLabel}

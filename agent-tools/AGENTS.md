@@ -20,3 +20,9 @@ npm run enrich
 npm run test:data
 npm run build
 ```
+
+## Partner favicons
+
+Run `npm run sync:favicons` from `agent-tools/` after changing partner websites or activity when preparing a local build with icons. Also run it before testing favicon rendering in a fresh checkout. It requires network access to Google and uses the active partner websites in `data/data.json`. GitHub Pages runs it automatically before each deployment build.
+
+The command reports how many domains received icons. It writes PNGs and their index to the Git-ignored `app/public/favicons/` directory. Run `npm run build` from `agent-tools/` afterward and verify that catalog image URLs are relative paths under `./favicons/`. Partners without an available icon use their initial. A regular build can run before icons are generated.

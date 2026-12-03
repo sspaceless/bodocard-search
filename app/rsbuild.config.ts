@@ -1,3 +1,4 @@
+import { existsSync, readFileSync } from 'node:fs';
 import { readFile, writeFile } from 'node:fs/promises';
 import { createRequire } from 'node:module';
 import { join } from 'node:path';
@@ -30,7 +31,11 @@ const prerender: RsbuildPlugin = {
   },
 };
 
+const faviconManifest = new URL('./public/favicons/index.json', import.meta.url);
+const faviconHosts = existsSync(faviconManifest) ? readFileSync(faviconManifest, 'utf8') : '[]';
+
 export default defineConfig({
+  source: { define: { __FAVICON_HOSTS__: faviconHosts } },
   plugins: [pluginReact(), prerender],
   environments: {
     web: {
