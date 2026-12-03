@@ -3,7 +3,7 @@ import { StoreCard } from '../StoreCard/StoreCard';
 import styles from './CatalogResults.module.css';
 
 export function CatalogResults() {
-  const { filtered, selected, addTag } = useCatalogFilters();
+  const { filtered, visibleCount, showMore, selected, addTag } = useCatalogFilters();
 
   if (filtered.length === 0) {
     return (
@@ -12,8 +12,15 @@ export function CatalogResults() {
   }
 
   return (
-    <div className={styles.cards}>
-      {filtered.map((row) => <StoreCard key={row.id} row={row} selected={selected} addTag={addTag} />)}
-    </div>
+    <>
+      <div className={styles.cards}>
+        {filtered.slice(0, visibleCount).map((row) => (
+          <StoreCard key={row.id} row={row} selected={selected} addTag={addTag} />
+        ))}
+      </div>
+      {visibleCount < filtered.length && (
+        <button className={styles.more} type="button" onClick={showMore}>Показати ще</button>
+      )}
+    </>
   );
 }

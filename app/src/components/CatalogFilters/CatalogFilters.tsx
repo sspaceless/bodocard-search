@@ -22,6 +22,7 @@ export function CatalogFilters() {
     query,
     selected,
     filtered,
+    visibleCount,
     canReset,
     setQuery,
     addTag,
@@ -81,7 +82,7 @@ export function CatalogFilters() {
         </div>
       </section>
       <div className={styles.bar}>
-        <p role="status">Показано {filtered.length} з {catalog.length}</p>
+        <p role="status">Показано {visibleCount} з {filtered.length} · У каталозі {catalog.length}</p>
       </div>
     </>
   );

@@ -4,6 +4,15 @@
   gap: var(--section-gap);
 }
 
+.more {
+  justify-self: center;
+  padding: .65rem 1rem;
+  border: 1px solid var(--control-border);
+  border-radius: .65rem;
+  color: var(--button-text);
+  background: var(--control-background);
+}
+
 .empty {
   margin: 0;
   padding: 1rem;
