@@ -1,0 +1,11 @@
+{
+  "name": "bodocard-search",
+  "private": true,
+  "scripts": {
+    "prepare": "husky",
+    "lint": "result=0; for package in app parser agent-tools; do npm --prefix \"$package\" run lint || result=1; done; exit \"$result\""
+  },
+  "devDependencies": {
+    "husky": "^9.1.7"
+  }
+}
