@@ -12,7 +12,7 @@ export function parseActivationPage(html: string): {
   let option: { value?: string; label: string } | undefined
 
   const parser = new Parser({
-    onopentag(tag, attributes) {
+    onopentag(tag, attributes: Partial<Record<string, string>>) {
       if (tag === 'select') {
         inProviderSelect = attributes.id === 'activation_data_providersData_0_provider'
       }
@@ -43,7 +43,7 @@ export function parseActivationPage(html: string): {
 export function parseCatalogPage(html: string): CatalogLink[] {
   const links: CatalogLink[] = []
   const parser = new Parser({
-    onopentag(tag, attributes) {
+    onopentag(tag, attributes: Partial<Record<string, string>>) {
       if (tag === 'a' && attributes.href && attributes['data-title']) {
         links.push({ label: attributes['data-title'].trim(), activationUrl: attributes.href })
       }
@@ -56,7 +56,7 @@ export function parseCatalogPage(html: string): CatalogLink[] {
 export function parseStoreWebsite(html: string): string | undefined {
   let website: string | undefined
   const parser = new Parser({
-    onopentag(_tag, attributes) {
+    onopentag(_tag, attributes: Partial<Record<string, string>>) {
       if (website || !attributes.class?.split(/\s+/).includes('activation-info__link')) return
       const encoded = attributes['data-link']
       if (!encoded || !/^[\dA-Za-z+/=\s]+$/.test(encoded)) return

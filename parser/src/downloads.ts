@@ -15,7 +15,7 @@ async function fetchSource(
       const response = await request(url, { headers, signal: AbortSignal.timeout(30_000) })
       if (!response.ok) {
         await response.body?.cancel()
-        throw new Error(`HTTP ${response.status}`)
+        throw new Error(`HTTP ${String(response.status)}`)
       }
       return await response.text()
     } catch (error) {
@@ -61,7 +61,7 @@ export async function downloadStorePages(
     for (let start = 0; start < pending.length; start += 3) {
       const batch = pending.slice(start, start + 3)
       const statuses = await Promise.all(batch.map(async ({ file, url }) => {
-        let status = 0
+        let status: number
         let html: string | undefined
         try {
           const response = await request(url, { signal: AbortSignal.timeout(15_000) })

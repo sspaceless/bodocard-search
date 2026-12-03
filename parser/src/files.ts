@@ -36,7 +36,7 @@ export function writeJson(path: string, value: unknown): Promise<void> {
 
 export async function withFileLock<T>(path: string, work: () => Promise<T>): Promise<T> {
   await mkdir(dirname(path), { recursive: true })
-  const lock = await open(path, 'wx').catch(error => {
+  const lock = await open(path, 'wx').catch((error: unknown) => {
     if ((error as NodeJS.ErrnoException).code === 'EEXIST') {
       throw new Error(`Partner data is locked by another update: ${path}`, { cause: error })
     }

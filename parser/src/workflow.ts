@@ -14,18 +14,19 @@ const optionsPath = join(cache, 'bodocard-options.json')
 const storeDirectory = join(cache, 'store-pages')
 const snapshotPath = join(cache, 'providers.json')
 const dataPath = join(parserDir, '..', 'data', 'data.json')
+const syncPath = join(parserDir, '..', 'data', 'sync.json')
 const updateLock = join(cache, 'partner-data.lock')
 
 export async function fetchSources(): Promise<void> {
   const count = await downloadSources((file, html) => writeAtomic(join(cache, file), html))
-  console.log(`Downloaded the activation page and ${count} catalog filters to ${cache}`)
+  console.log(`Downloaded the activation page and ${String(count)} catalog filters to ${cache}`)
 }
 
 export async function parseOptions(html = activation, output = optionsPath): Promise<void> {
   const { options } = parseActivationPage(await readText(html))
   if (!options.length) throw new Error(`No provider options found in ${html}`)
   await writeJson(output, options)
-  console.log(`${options.length} options written to ${output}`)
+  console.log(`${String(options.length)} options written to ${output}`)
 }
 
 async function readProviders(): Promise<Provider[]> {
@@ -50,10 +51,10 @@ async function downloadStores(providers: readonly Provider[]): Promise<void> {
   }))
   const failed = await downloadStorePages(existing.filter(store => store !== undefined),
     (file, html) => writeAtomic(join(storeDirectory, file), html))
-  if (failed.length) console.warn(`Could not download ${failed.length} store pages:\n${failed.join('\n')}`)
+  if (failed.length) console.warn(`Could not download ${String(failed.length)} store pages:\n${failed.join('\n')}`)
 }
 
-async function writeSnapshot(providers: readonly Provider[]): Promise<void> {
+async function writeSnapshot(providers: readonly Provider[], recordSync = false): Promise<void> {
   const rows = await Promise.all(providers.map(async provider => {
     const html = await readOptionalText(join(storeDirectory, storePageName(provider.sources[0])))
     return {
@@ -62,12 +63,17 @@ async function writeSnapshot(providers: readonly Provider[]): Promise<void> {
     }
   }))
   await withFileLock(updateLock, async () => {
-    const previousText = await readOptionalText(dataPath)
-    const previous: PublishedPartner[] = JSON.parse(previousText ?? '[]')
+    const [previousText, syncText] = await Promise.all([
+      readOptionalText(dataPath),
+      recordSync ? readOptionalText(syncPath) : undefined,
+    ])
+    const sync = JSON.parse(syncText ?? '{}') as Record<string, unknown>
+    const previous = JSON.parse(previousText ?? '[]') as PublishedPartner[]
     const partners = reconcilePartnerActivity(rows, previous)
     await writeJson(snapshotPath, rows)
     await writeJson(dataPath, partners)
-    console.log(`${rows.length} BODOCARD providers written to ${snapshotPath}, ${partners.length - rows.length} inactive retained`)
+    if (recordSync) await writeJson(syncPath, { ...sync, lastSyncedAt: new Date().toISOString() })
+    console.log(`${String(rows.length)} BODOCARD providers written to ${snapshotPath}, ${String(partners.length - rows.length)} inactive retained`)
   })
 }
 
@@ -84,5 +90,5 @@ export async function refresh(): Promise<void> {
   await parseOptions()
   const providers = await readProviders()
   await downloadStores(providers)
-  await writeSnapshot(providers)
+  await writeSnapshot(providers, true)
 }

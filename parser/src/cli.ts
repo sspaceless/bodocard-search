@@ -8,7 +8,7 @@ const usage = `Commands:
   fetch-stores                        Download uncached store pages
   extract                             Write the provider snapshot from cached HTML and update activity`
 
-async function main([command, ...args]: string[]): Promise<void> {
+async function main([command, ...args]: [command?: string, ...args: string[]]): Promise<void> {
   if (command === undefined || command === '--help') {
     console.log(usage)
     return
