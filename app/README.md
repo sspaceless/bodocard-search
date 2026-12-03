@@ -22,4 +22,6 @@ See [`AGENTS.md`](AGENTS.md) for frontend implementation conventions.
 
 ## Publishing
 
-Publish `app/dist/client/` to GitHub Pages. The generated asset URLs work at the domain root and under `/bodocard-search/`. Rebuild after refreshing or classifying partner data. The [root README](../README.md#refresh-bodocard-data) describes that workflow.
+In the GitHub repository, select **Settings → Pages → Build and deployment → Source → GitHub Actions**. The deployment workflow builds and publishes `app/dist/client/` on pushes to `main`. To deploy `main` manually, run **Deploy to GitHub Pages** from the **Actions** tab.
+
+The generated asset URLs work at the domain root and under `/bodocard-search/`. Push updated partner data to `main` to publish it. The [root README](../README.md#refresh-bodocard-data) describes how to refresh and classify the data.
