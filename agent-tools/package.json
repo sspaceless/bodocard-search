@@ -1,0 +1,14 @@
+{
+  "name": "bodocard-agent-tools",
+  "private": true,
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "agent": "node src/cli.mts",
+    "pending": "node src/cli.mts pending",
+    "enrich": "node src/cli.mts enrich",
+    "build": "node src/cli.mts build --write",
+    "check:types": "tsgo --noEmit",
+    "test:data": "node --test test/data.test.cjs"
+  },
+  "devDependencies": { "@types/node": "24.19.2", "@typescript/native-preview": "7.0.0-dev.20260707.2" }
+}

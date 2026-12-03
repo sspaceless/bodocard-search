@@ -1,0 +1,18 @@
+{
+  "name": "bodocard-parser",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "parser": "node src/cli.ts",
+    "refresh": "node src/cli.ts refresh",
+    "agent": "npm --prefix ../agent-tools run --silent agent --",
+    "pending": "npm --prefix ../agent-tools run --silent pending",
+    "enrich": "npm --prefix ../agent-tools run --silent enrich",
+    "build": "npm --prefix ../agent-tools run --silent build",
+    "check:types": "tsgo --noEmit",
+    "test:data": "npm --prefix ../agent-tools run --silent test:data"
+  },
+  "dependencies": { "htmlparser2": "10.0.0" },
+  "devDependencies": { "@types/node": "24.19.2", "@typescript/native-preview": "7.0.0-dev.20260707.2" }
+}
