@@ -25,6 +25,6 @@ See [`AGENTS.md`](AGENTS.md) for frontend implementation conventions and [partne
 
 ## Publishing
 
-In the GitHub repository, select **Settings → Pages → Build and deployment → Source → GitHub Actions**. The deployment workflow downloads available partner favicons into `public/favicons/` before it builds and publishes `app/dist/client/` on pushes to `main`. To deploy `main` manually, run **Deploy to GitHub Pages** from the **Actions** tab.
+In the GitHub repository, select **Settings → Pages → Build and deployment → Source → GitHub Actions**. The deployment workflow builds with the committed partner favicons and publishes `app/dist/client/` on pushes to `main`. To deploy `main` manually, run **Deploy to GitHub Pages** from the **Actions** tab.
 
 Relative asset URLs support both the domain root and `/bodocard-search/`. The workflow uses the committed catalog data. Follow the [data refresh workflow](../README.md#refresh-bodocard-data) to publish updated partner data.

@@ -1,5 +1,5 @@
 import { Buffer } from 'node:buffer';
-import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
 import { URL } from 'node:url';
 import type { PartnerRecord } from './model.mts';
 
@@ -48,15 +48,20 @@ async function fetchIcon(host: string): Promise<Buffer | null> {
 }
 
 await mkdir(output, { recursive: true });
-const downloaded: string[] = [];
+const existingFiles = new Set(await readdir(output));
+const available: string[] = [];
+let downloaded = 0;
 const pending = hosts.values();
 await Promise.all(Array.from({ length: 12 }, async () => {
   for (const host of pending) {
     const icon = await fetchIcon(host);
-    if (!icon) continue;
-    await writeFile(new URL(host + '.png', output), icon);
-    downloaded.push(host);
+    const filename = `${host}.png`;
+    if (icon) {
+      await writeFile(new URL(filename, output), icon);
+      downloaded += 1;
+    }
+    if (icon || existingFiles.has(filename)) available.push(host);
   }
 }));
-await writeFile(new URL('index.json', output), JSON.stringify(downloaded.sort()));
-console.log(`Downloaded favicons: ${String(downloaded.length)}/${String(hosts.length)}`);
+await writeFile(new URL('index.json', output), `${JSON.stringify(available.sort(), null, 2)}\n`);
+console.log(`Favicons available: ${String(available.length)}/${String(hosts.length)} (${String(downloaded)} downloaded)`);

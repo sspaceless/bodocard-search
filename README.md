@@ -39,9 +39,10 @@ From the repository root, run the following sequence after installing the packag
 npm --prefix parser run refresh
 npm --prefix agent-tools run enrich
 npm --prefix agent-tools run test:data
+npm --prefix agent-tools run sync:favicons
 npm --prefix app run build
 ```
 
 `refresh` updates the local provider snapshot, reconciles activity by provider ID, and records `lastSyncedAt`. For editorial updates, use the [agent tools workflow](agent-tools/README.md#enrich-partner-data) to inspect pending partners and edit rules before enrichment. `enrich` regenerates the published partner data and tag registry and records `lastClassifiedAt`. See the [parser README](parser/README.md) for individual stages.
 
-Commit the updated files in `data/` and any editorial rule changes. A push to `main` builds and deploys the catalog using the committed data.
+Commit the updated files in `data/`, the generated PNGs and index in `app/public/favicons/`, and any editorial rule changes. A push to `main` builds and deploys the catalog using those committed files.
