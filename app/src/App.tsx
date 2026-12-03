@@ -11,7 +11,7 @@ export function App() {
     <main className={styles.page}>
       <header className={styles.header}>
         <div>
-          <h1>Каталог мереж BODOCARD</h1>
+          <h1>Каталог партнерів BODOCARD</h1>
           <p>Знайдіть мережу за назвою або тегами.</p>
         </div>
         <ThemeSwitch />
